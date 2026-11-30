@@ -14,8 +14,8 @@ and no dependencies. It runs on GitHub Pages as-is.
 ## Quick start
 
 ```bash
-git clone https://github.com/bineetaol/bineetaol.github.io.git
-cd bineetaol.github.io
+git clone https://github.com/maheshbhya/maheshbhya.github.io.git
+cd maheshbhya.github.io
 python3 -m http.server 8080        # or: npm start
 ```
 
@@ -42,7 +42,7 @@ URL safety, the section renderers, and a check of every file in `data/`
 
 Push to the `main` branch of `bineetaol/bineetaol.github.io`. GitHub Pages
 serves the repository root, so the site appears at
-<https://bineetaol.github.io/> a minute or two later.
+<https://maheshbhya.github.io/> a minute or two later.
 
 ---
 
